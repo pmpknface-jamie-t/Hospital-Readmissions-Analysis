@@ -1,0 +1,38 @@
+======================================================================
+HOSPITAL READMISSIONS ANALYSIS SUMMARY
+FY 2026 Data - CMS Hospital Readmissions Reduction Program
+======================================================================
+
+NATIONAL OVERVIEW
+----------------------------------------------------------------------
+Total Hospitals Analyzed: 3,055
+Total Records: 11,720
+States Covered: 51
+Conditions Tracked: 6 (AMI, HF, Pneumonia, COPD, Hip/Knee, CABG)
+
+PENALTY STATISTICS
+----------------------------------------------------------------------
+Records with Penalties (ratio > 1.0): 5,643 (48.1%)
+Records Performing Well (ratio < 1.0): 6,070 (51.8%)
+Average Excess Readmission Ratio: 1.002
+Median: 0.997
+
+TOP 5 WORST STATES (by Avg Ratio)
+----------------------------------------------------------------------
+MA: 1.034 (52 hospitals)
+NJ: 1.028 (61 hospitals)
+FL: 1.023 (164 hospitals)
+IL: 1.019 (109 hospitals)
+MS: 1.014 (50 hospitals)
+
+TOP 5 BEST STATES (by Avg Ratio)
+----------------------------------------------------------------------
+UT: 0.956 (29 hospitals)
+MT: 0.954 (10 hospitals)
+ME: 0.952 (13 hospitals)
+ND: 0.947 (7 hospitals)
+ID: 0.943 (14 hospitals)
+
+======================================================================
+Files exported to outputs/ folder for dashboard use
+======================================================================
