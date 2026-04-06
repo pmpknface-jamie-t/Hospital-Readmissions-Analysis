@@ -1,0 +1,71 @@
+{
+  "name": "CRICO Healthcare Theme",
+  "dataColors": [
+    "#A51C30",
+    "#3B2883",
+    "#6578B4",
+    "#7FA4D1",
+    "#68666F",
+    "#ED5541",
+    "#E87D1E",
+    "#D5D0CA"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#68666F",
+  "tableAccent": "#A51C30",
+  "good": "#7FA4D1",
+  "neutral": "#D5D0CA",
+  "bad": "#A51C30",
+  "maximum": "#3B2883",
+  "center": "#6578B4",
+  "minimum": "#7FA4D1",
+  "null": "#D5D0CA",
+  "textClasses": {
+    "callout": {
+      "fontSize": 45,
+      "fontFace": "Segoe UI",
+      "color": "#A51C30"
+    },
+    "title": {
+      "fontSize": 18,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#3B2883"
+    },
+    "header": {
+      "fontSize": 14,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#68666F"
+    },
+    "label": {
+      "fontSize": 11,
+      "fontFace": "Segoe UI",
+      "color": "#68666F"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "color": {
+              "solid": {
+                "color": "#D5D0CA"
+              }
+            },
+            "show": true
+          }
+        ]
+      }
+    }
+  }
+}
